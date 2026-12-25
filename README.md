@@ -1,4 +1,4 @@
-[![Swapnil Kumar. If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/github-cover-cutout.jpg)](https://swapnil.tech/)
+[![Swapnil Kumar. If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/github-cover-portfolio.jpg)](https://swapnil.tech/)
 
 I build backend services, AI products, and automation. I like the problems that show up after a prototype works, such as recovering interrupted jobs, handling provider outages, and making releases repeatable.
 
