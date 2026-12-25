@@ -1,17 +1,20 @@
-[![If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/portfolio-cover.jpg)](https://swapnil.tech/)
+[![Swapnil Kumar. If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/github-cover.jpg)](https://swapnil.tech/)
 
-I’m a software engineer building products for speech, search, and learning. I work across desktop and web, with a focus on background jobs, service integrations, and keeping workflows reliable when dependencies fail.
+I build backend services, AI products, and automation. I like the problems that show up after a prototype works, such as recovering interrupted jobs, handling provider outages, and making releases repeatable.
 
-[**Portfolio ↗**](https://swapnil.tech/) &nbsp;·&nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/dmtoswapnil/)
+[**Portfolio**](https://swapnil.tech/) · [**Résumé**](https://swapnil.tech/resume) · [**LinkedIn**](https://www.linkedin.com/in/dmtoswapnil/)
 
-## Products
+```yaml
+# Core stack
+build: [Python, Node.js, TypeScript]
+data:  [PostgreSQL, Redis]
+ship:  [Docker, AWS, GitHub Actions]
+```
 
-- **[HeySaral](https://heysaral.com/)** · Voice dictation and writing for macOS and Windows, with local transcription as a fallback when cloud speech providers are unavailable.
-- **[LeadScrappy](https://leadscrappy.cv/)** · B2B lead research platform I co-built, with background searches, duplicate detection, and spreadsheet exports.
-- **[SaralAI](https://www.saralai.xyz/)** and **[FlashLearn](https://flashlearn.saralai.xyz/)** · A browser reading assistant and a spaced-repetition study app with deck imports.
-- **[Browzie](https://browzie.cv/)** · A tool I co-built that connects coding assistants to a user's browser.
+## Selected work
 
-## Automation
+- **[HeySaral](https://heysaral.com/)** · I built a voice dictation app for macOS and Windows with **1,000+ downloads**. It falls back to local Whisper when cloud speech providers are unavailable. [Case study](https://swapnil.tech/work/heysaral)
+- **[LeadScrappy](https://leadscrappy.cv/)** · I co-built a lead research platform with **20+ paying customers**. Searches keep running after the dashboard closes, and exports deduplicate records. [Case study](https://swapnil.tech/work/leadscrappy)
+- **[DealFlow AI](https://github.com/decodeswapnil/dealflow-ai)** and **[Docker Snooze](https://github.com/decodeswapnil/docker-snooze)** · I built a queue-based publishing pipeline and a Docker Compose scheduler that catches up on missed runs. [Case study](https://swapnil.tech/work/docker)
 
-- **[DealFlow AI](https://github.com/decodeswapnil/dealflow-ai)** · A queue-based pipeline that finds, scores, and publishes e-commerce deals to Telegram.
-- **[Docker Snooze](https://github.com/decodeswapnil/docker-snooze)** · A dashboard that schedules when Docker Compose services start and stop, with catch-up for missed runs.
+I also built [SaralAI](https://www.saralai.xyz/) and [FlashLearn](https://flashlearn.saralai.xyz/) for reading and study, and co-built [Browzie](https://browzie.cv/) to connect coding assistants to a user’s browser.
