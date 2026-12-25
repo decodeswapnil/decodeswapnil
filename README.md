@@ -23,3 +23,8 @@ ship:  [Docker, AWS, GitHub Actions]
 - **[DealFlow AI](https://github.com/decodeswapnil/dealflow-ai)** and **[Docker Snooze](https://github.com/decodeswapnil/docker-snooze)** · I built a queue-based publishing pipeline and a Docker Compose scheduler that catches up on missed runs. [Case study](https://swapnil.tech/work/docker)
 
 I also built [SaralAI](https://www.saralai.xyz/) and [FlashLearn](https://flashlearn.saralai.xyz/) for reading and study, and co-built [Browzie](https://browzie.cv/) to connect coding assistants to a user’s browser.
+
+## Developer tools
+
+- **[AutoCode](https://github.com/decodeswapnil/AutoCode)** · A cross-platform Python launcher for Claude Code and Codex CLI with account switching and session recovery.
+- **[AntiCopy](https://github.com/decodeswapnil/AntiCopy)** · A Vite kit for deterring casual copying and improving mobile load performance, with Cloudflare Worker rules and Playwright checks.
