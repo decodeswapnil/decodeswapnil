@@ -1,4 +1,9 @@
-[![Swapnil Kumar. If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/github-cover-portfolio.jpg)](https://swapnil.tech/)
+<a href="https://swapnil.tech/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-cover-natural.jpg">
+    <img src="assets/github-cover-typing.gif" alt="Swapnil Kumar. If I see a task twice, I turn it into a tool. Visit swapnil.tech." width="1296">
+  </picture>
+</a>
 
 I build backend services, AI products, and automation. I like the problems that show up after a prototype works, such as recovering interrupted jobs, handling provider outages, and making releases repeatable.
 
