@@ -1,10 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img alt="Swapnil Kumar, Software Engineer. Backend, AI products and automation." src="assets/banner-light.png" width="1200" height="296">
-</picture>
+[![If I see a task twice, I turn it into a tool. Visit swapnil.tech.](assets/portfolio-cover.jpg)](https://swapnil.tech/)
 
-I build products around speech, search, and learning. I work across desktop and web, with a focus on background jobs, service integrations, and keeping workflows reliable when dependencies fail.
+I’m a software engineer building products for speech, search, and learning. I work across desktop and web, with a focus on background jobs, service integrations, and keeping workflows reliable when dependencies fail.
 
 [**Portfolio ↗**](https://swapnil.tech/) &nbsp;·&nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/dmtoswapnil/)
 
