@@ -18,12 +18,12 @@ I build backend services, AI products and automation. At Accenture I made a Team
 ## Projects
 
 <p align="center">
-  <a href="https://heysaral.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-saral-dark.svg"><img src="assets/logo-saral-light.svg" alt="HeySaral: voice typing for Mac and Windows" width="410"></picture></a>
-  <a href="https://leadscrappy.cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-leadscrappy-dark.svg"><img src="assets/logo-leadscrappy-light.svg" alt="LeadScrappy: clean business leads for any region" width="410"></picture></a>
-  <a href="https://github.com/decodeswapnil/AutoCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-autocode-dark.svg"><img src="assets/logo-autocode-light.svg" alt="AutoCode: carries on the same chat on another account at a usage limit" width="410"></picture></a>
-  <a href="https://github.com/decodeswapnil/docker-snooze"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-docker-dark.svg"><img src="assets/logo-docker-light.svg" alt="Docker Snooze: puts idle containers to sleep" width="410"></picture></a>
-  <a href="https://github.com/decodeswapnil/dealflow-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dealflow-dark.svg"><img src="assets/logo-dealflow-light.svg" alt="DealFlow AI: finds deals, checks them and posts the good ones" width="410"></picture></a>
-  <a href="https://github.com/decodeswapnil/AntiCopy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-anticopy-dark.svg"><img src="assets/logo-anticopy-light.svg" alt="AntiCopy: makes a website lighter and harder to copy" width="410"></picture></a>
+  <a href="https://heysaral.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-saral-dark.svg"><img src="assets/box-saral-light.svg" alt="HeySaral: voice typing for Mac and Windows" width="410"></picture></a>
+  <a href="https://leadscrappy.cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-leadscrappy-dark.svg"><img src="assets/box-leadscrappy-light.svg" alt="LeadScrappy: clean business leads for any region" width="410"></picture></a>
+  <a href="https://github.com/decodeswapnil/AutoCode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-autocode-dark.svg"><img src="assets/box-autocode-light.svg" alt="AutoCode: carries on the same chat on another account at a usage limit" width="410"></picture></a>
+  <a href="https://github.com/decodeswapnil/docker-snooze"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-docker-dark.svg"><img src="assets/box-docker-light.svg" alt="Docker Snooze: puts idle containers to sleep" width="410"></picture></a>
+  <a href="https://github.com/decodeswapnil/dealflow-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-dealflow-dark.svg"><img src="assets/box-dealflow-light.svg" alt="DealFlow AI: finds deals, checks them and posts the good ones" width="410"></picture></a>
+  <a href="https://github.com/decodeswapnil/AntiCopy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/box-anticopy-dark.svg"><img src="assets/box-anticopy-light.svg" alt="AntiCopy: makes a website lighter and harder to copy" width="410"></picture></a>
 </p>
 
 ## Toolbox
